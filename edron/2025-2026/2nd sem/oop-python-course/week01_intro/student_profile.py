@@ -1,0 +1,10 @@
+name_ebg = input("Enter your name: ")
+age_ebg = input("Enter your age: ")
+course_ebg = input("Enter your course: ")
+university_ebg = input("Enter your university: ")
+
+print("\n----- STUDENT PROFILE -----")
+print("Name:", name_ebg)
+print("Age:", age_ebg)
+print("Course:", course_ebg)
+print("University:", university_ebg)
